@@ -60,10 +60,11 @@ python build_research_presentation.py --analysis-dir output/illinois_snapshot_20
 ```
 
 The analyzer writes its report/figures through `seasonal_free_back_report.py`.
-The presentation uses `seasonal_research_presentation.py` and writes PDF,
-PowerPoint, notes, and figures under `seasonal_free_back/presentation/`.
-The `--seasonal` flag is essential: the default rebuilds the historical
-presentation under `presentation/`.
+This presentation command rebuilds the earlier programmatic deck with
+`seasonal_research_presentation.py` and writes to
+`seasonal_free_back/presentation/`. The [final presentation](../findings/README.md)
+was developed from a separately edited deck using `enrich_user_presentation.py`.
+Its input deck is stored in the original workspace.
 
 ## Historical six-pair and direct analyses
 

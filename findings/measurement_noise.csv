@@ -1,0 +1,13 @@
+course,sex,indicator_precision,swimmer_seasons,adjusted_r
+Y,F,multi_meet_averaged,295,0.4587313964233952
+Y,F,single_meet_degraded,295,0.5189337440708198
+Y,F,noise_inflation_delta,295,0.0602023476474246
+Y,M,multi_meet_averaged,305,0.38932056918028773
+Y,M,single_meet_degraded,305,0.4085777380280342
+Y,M,noise_inflation_delta,305,0.019257168847746475
+L,F,multi_meet_averaged,74,0.4839855710406022
+L,F,single_meet_degraded,74,0.47055827414770046
+L,F,noise_inflation_delta,74,-0.01342729689290173
+L,M,multi_meet_averaged,80,0.43023341162306383
+L,M,single_meet_degraded,80,0.46182182001079536
+L,M,noise_inflation_delta,80,0.031588408387731526

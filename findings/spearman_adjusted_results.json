@@ -1,0 +1,63 @@
+{
+  "source_sha256": "7687a01a58b85d3f8d1bc6d3465da67e06b9702c8ffca73b132b6abf4d781b46",
+  "course": "Y",
+  "sex": "F",
+  "cohort": "same Girls SCY both-indicator cohort already used by the density plot",
+  "records": 1446,
+  "unique_swimmers": 1075,
+  "meets": 151,
+  "bootstrap_repetitions": 400,
+  "seed": 20261003,
+  "definition": "Spearman correlation of free/back residuals after the existing log-score adjustment. Bootstrap ranks use the weighted empirical mid-distribution; unit weights reproduce ordinary Spearman.",
+  "inference": "Pointwise percentile 95% intervals and approximate two-sided Fisher-z Wald p-values using crossed swimmer/meet refit variance. Independence of individual races is not assumed.",
+  "limitations": "Ranks do not remove all latent ability. This is rank correlation of fitted residuals, not conventional partial Spearman fitted on ranks. Selection and model errors remain. 400-draw quantiles have Monte Carlo uncertainty.",
+  "method_sources": [
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.spearmanr.html",
+    "https://arxiv.org/abs/1106.2125",
+    "https://www.stata.com/manuals/rregress.pdf",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.t.html"
+  ],
+  "results": [
+    {
+      "skill_adjusted": false,
+      "pearson_r": 0.879115314153395,
+      "spearman_rho": 0.8468261569156306,
+      "pearson_ci_low": 0.8316133599735065,
+      "pearson_ci_high": 0.8891137867041452,
+      "pearson_bootstrap_se": 0.014411065019156113,
+      "pearson_significant_5pct": true,
+      "spearman_ci_low": 0.789925911045411,
+      "spearman_ci_high": 0.8571353885359059,
+      "spearman_bootstrap_se": 0.017858077788151686,
+      "spearman_significant_5pct": true,
+      "pearson_fisher_z_bootstrap_se": 0.05591307579037977,
+      "pearson_wald_t": 24.53557819027611,
+      "pearson_p_value_approx": 2.2465340126784508e-54,
+      "spearman_fisher_z_bootstrap_se": 0.05613706470719179,
+      "spearman_wald_t": 22.17474641049086,
+      "spearman_p_value_approx": 3.3579565082857772e-49
+    },
+    {
+      "skill_adjusted": true,
+      "pearson_r": 0.464467970492581,
+      "spearman_rho": 0.45190425219030056,
+      "pearson_ci_low": 0.37408583731591327,
+      "pearson_ci_high": 0.5203289056225697,
+      "pearson_bootstrap_se": 0.03748612205649982,
+      "pearson_significant_5pct": true,
+      "spearman_ci_low": 0.3589480409966751,
+      "spearman_ci_high": 0.5056824152581321,
+      "spearman_bootstrap_se": 0.036342903685645266,
+      "spearman_significant_5pct": true,
+      "pearson_fisher_z_bootstrap_se": 0.04693369028205971,
+      "pearson_wald_t": 10.717105227988965,
+      "pearson_p_value_approx": 2.9648899314991286e-20,
+      "spearman_fisher_z_bootstrap_se": 0.04486234556602531,
+      "spearman_wald_t": 10.857448991300618,
+      "spearman_p_value_approx": 1.2550613768271811e-20
+    }
+  ],
+  "input_results_sha256": "86daa3461dfb99b9a0263a44e19708836529d1342aca2b8fde07667c71ae6012",
+  "p_value_method": "Approximate two-sided Fisher-z Wald test: t = atanh(estimate) / SD(atanh(crossed-bootstrap estimates)); reference Student t with df = min(1075 swimmers, 151 meets) - 1 = 150. The 400 refits account for shared swimmers and meets and refit all estimation stages. These small p-values extrapolate a model-based reference tail; they are not exact permutation p-values or empirically resolved tail probabilities from 400 draws. No multiple-testing adjustment is applied.",
+  "p_value_df": 150
+}

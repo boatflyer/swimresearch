@@ -31,6 +31,9 @@ and analysis tables appear in `output/demo/`.
 
 ## Current results
 
+The [final findings](findings/README.md) include the study report, the final
+presentation, and aggregate results.
+
 The seasonal freestyle–backstroke study includes 67,818 supporting races and
 11,839 swimmer-seasons, analyzed separately by sex and course. Ordinary valid races can occur at different
 meets in the same predefined September–August season. At least one independent
@@ -41,10 +44,8 @@ skill indicators are observed. These predictive associations are conditional
 on the observed skill indicators. See the [research guide](docs/research.md)
 for study design and limitations.
 
-In the original research workspace, the report, figures, and presentation are
-under `output/illinois_snapshot_2026_10_02_213328/seasonal_free_back/`. The
-historical six-pair report is in the adjacent `stroke_skill/` directory and
-uses the narrower same-meet design.
+The historical six-pair report uses the narrower same-meet design and is
+archived in the original research workspace.
 
 ## Local inputs
 

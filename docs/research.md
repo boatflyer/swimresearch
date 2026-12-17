@@ -5,8 +5,8 @@ filenames or similar coefficients do not make their outputs duplicate analyses.
 
 ## Primary seasonal freestyle–backstroke study
 
-Read the full report (`output/illinois_snapshot_2026_10_02_213328/seasonal_free_back/report.md` in the local workspace)
-before interpreting estimates. Its source is the frozen October 2, 2026
+See the [seasonal study report](../findings/report.md) and
+[final presentation](../findings/swimming_research.pdf) for the full results. Its source is the frozen October 2, 2026
 Illinois snapshot, not the continually growing live scraper database.
 
 The question is whether typical seasonal 100 freestyle and backstroke performance
