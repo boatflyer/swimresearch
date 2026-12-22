@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from analyze_200_evenness_broad import analysis_cells, choose, meet_class, normalized_meet_name, season_from_month
+from swimresearch.analysis.analyze_200_evenness_broad import analysis_cells, choose, meet_class, normalized_meet_name, season_from_month
 
 
 def row(swimmer: int, meet_id: str, round_name: str, time: float) -> dict:

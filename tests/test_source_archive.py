@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-import source_archive as archive
+import swimresearch.source_archive as archive
 
 
 class SourceArchiveTests(unittest.TestCase):

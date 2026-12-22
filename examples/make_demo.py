@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from analyze_ranked_strokes import RANK_FIELDS, ROOT, STROKES, TIME_FIELDS, write_csv
+from swimresearch.analysis.analyze_ranked_strokes import RANK_FIELDS, ROOT, STROKES, TIME_FIELDS, write_csv
 
 
 def main():

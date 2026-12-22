@@ -8,7 +8,7 @@ from collections import defaultdict
 import numpy as np
 from scipy.stats import rankdata
 
-from analyze_expanded_significance import association, holm_adjust, stroke_cells, load_selected
+from swimresearch.analysis.analyze_expanded_significance import association, holm_adjust, stroke_cells, load_selected
 
 
 class ExpandedSignificanceTests(unittest.TestCase):

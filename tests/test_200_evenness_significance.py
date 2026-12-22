@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from analyze_200_evenness_significance import (
+from swimresearch.analysis.analyze_200_evenness_significance import (
     centered_ranks, correlation_from_ranks, holm_adjust, permutation_p,
     within_meet_cells_by_event,
 )

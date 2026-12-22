@@ -9,8 +9,8 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from analyze_200_four_splits import cell_profiles, normalized_quarters
-from analyze_200_split_ratios import selected_200_races, validated_200_quarters
+from swimresearch.analysis.analyze_200_four_splits import cell_profiles, normalized_quarters
+from swimresearch.analysis.analyze_200_split_ratios import selected_200_races, validated_200_quarters
 
 
 def race(swimmer: str, quarters: tuple[float, float, float, float]) -> dict:

@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from analyze_200_evenness import cell_comparison, split_cv
+from swimresearch.analysis.analyze_200_evenness import cell_comparison, split_cv
 
 
 def result(swimmer: int, quarters: tuple[float, float, float, float]) -> dict:

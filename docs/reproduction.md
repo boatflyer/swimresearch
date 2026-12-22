@@ -28,7 +28,7 @@ then compares the six numerical output files with saved results. It preserves
 those numerical outputs and writes `seasonal_free_back/reproduction.json`.
 
 ```bash
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u analyze_seasonal_free_back.py --analysis-dir output/illinois_snapshot_2026_10_02_213328 --bootstrap 400 --folds 5 --seed 20261003 --verify
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u -m swimresearch.analysis.analyze_seasonal_free_back --analysis-dir output/illinois_snapshot_2026_10_02_213328 --bootstrap 400 --folds 5 --seed 20261003 --verify
 ```
 
 Success ends with `VERIFIED: all aggregate numerical outputs reproduce from
@@ -55,8 +55,8 @@ verification above to check existing numbers without replacing them. Preserve
 a version before changing methods or parameters.
 
 ```bash
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u analyze_seasonal_free_back.py --analysis-dir output/illinois_snapshot_2026_10_02_213328 --bootstrap 400 --folds 5 --seed 20261003
-python build_research_presentation.py --analysis-dir output/illinois_snapshot_2026_10_02_213328 --seasonal
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u -m swimresearch.analysis.analyze_seasonal_free_back --analysis-dir output/illinois_snapshot_2026_10_02_213328 --bootstrap 400 --folds 5 --seed 20261003
+python -m swimresearch.presentation.build_research_presentation --analysis-dir output/illinois_snapshot_2026_10_02_213328 --seasonal
 ```
 
 The analyzer writes its report/figures through `seasonal_free_back_report.py`.
@@ -73,9 +73,9 @@ baseline and `stroke_extensions/combined_76_tests.csv` to validate earlier
 specifications and reconstruct the historical inference family.
 
 ```bash
-python analyze_free_back_skill.py --analysis-dir output/illinois_snapshot_2026_10_02_213328
-python analyze_stroke_skill.py --analysis-dir output/illinois_snapshot_2026_10_02_213328
-python build_research_presentation.py --analysis-dir output/illinois_snapshot_2026_10_02_213328
+python -m swimresearch.analysis.analyze_free_back_skill --analysis-dir output/illinois_snapshot_2026_10_02_213328
+python -m swimresearch.analysis.analyze_stroke_skill --analysis-dir output/illinois_snapshot_2026_10_02_213328
+python -m swimresearch.presentation.build_research_presentation --analysis-dir output/illinois_snapshot_2026_10_02_213328
 ```
 
 Do not label those six-pair results seasonal; eligibility and metrics differ.

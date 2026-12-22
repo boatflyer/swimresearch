@@ -4,7 +4,7 @@ from collections import defaultdict
 
 import numpy as np
 
-from analyze_free_back_skill import matched_cells, measures, residual_association
+from swimresearch.analysis.analyze_free_back_skill import matched_cells, measures, residual_association
 
 
 class FreeBackSkillTests(unittest.TestCase):

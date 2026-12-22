@@ -1,44 +1,30 @@
 # Project map
 
-Root Python locations preserve compatibility. Many scripts derive their root
-from `__file__`, import sibling modules, or launch root-relative subprocesses.
-Those locations determine the default input and output paths.
+| Location | What you’ll find |
+| --- | --- |
+| [`findings/`](../findings/README.md) | Final study report, slide deck, aggregate tables, and figures |
+| [`swimresearch/analysis/`](../swimresearch/analysis/) | Seasonal and historical analyses, plus report generation |
+| [`swimresearch/presentation/`](../swimresearch/presentation/) | Slide assembly and calculations used in the final presentation |
+| [`swimresearch/`](../swimresearch/) | Shared storage, identity handling, and offline input preparation |
+| [`tests/`](../tests/) | Offline analysis and storage tests |
+| [`examples/`](../examples/) | Fictional inputs for the synthetic demo |
+| `data/` and `output/` | Local research inputs and generated outputs |
 
-## Directory roles
+## Main entry points
 
-| Location | Role | Maintenance rule |
-|---|---|---|
-| Root `*.py` | Analysis, local data preparation, and presentation entry points | Preserve the root-relative paths |
-| `tests/` | Offline research and storage tests | Run with `python -m unittest discover -s tests` |
-| `examples/` | Synthetic demo | Generates fictional local inputs |
-| `docs/` | Study designs and reproduction instructions | Start at the root README |
-| `data/` | Local research inputs and frozen snapshots | Stored outside Git |
-| `output/` | Local reports, figures, and presentation exports | Stored outside Git |
+Run Python modules from the repository root.
 
-## Main source modules
+| Task | Command |
+| --- | --- |
+| Analyze the synthetic ranked-stroke data | `python -m swimresearch.analysis.analyze_ranked_strokes --help` |
+| Refit the primary seasonal freestyle and backstroke study | `python -m swimresearch.analysis.analyze_seasonal_free_back --help` |
+| Rerun the historical six-pair analysis | `python -m swimresearch.analysis.analyze_stroke_skill --help` |
+| Build the programmatic slide deck | `python -m swimresearch.presentation.build_research_presentation --help` |
+| Reproduce the final slide’s Pearson and Spearman checks | `python -m swimresearch.presentation.analyze_presentation_spearman --help` |
+| Run the offline tests | `python -m unittest discover -s tests` |
 
-| Task | Modules |
-|---|---|
-| Seasonal free/back | `analyze_seasonal_free_back.py`, `seasonal_free_back_report.py` |
-| Current presentation | `build_research_presentation.py --seasonal`, `seasonal_research_presentation.py` |
-| Historical six-pair adjustment | `analyze_stroke_skill.py` |
-| Earlier direct adjustment/extensions | `analyze_free_back_skill.py`, `extend_stroke_correlations.py`, `adjust_stroke_swimmer_effects.py`, `stroke_plot_diagnostics.py` |
-| Baseline/presentation | `analyze_expanded_significance.py`, `research_presentation_content.py`, `presentation_calculations.py` |
-| Logical CSV/SQLite abstraction | `research_storage.py`; report CSVs stay ordinary files |
-| Frozen merge/snapshot | `prepare_swimcloud_analysis.py` |
-| Other cohorts | `analyze_usms.py`, `analyze_lenex_youth.py`, `analyze_world_aquatics.py`, `analyze_illinois_championships.py` |
-| Longitudinal/pacing | `analyze_illinois_longitudinal.py`, `analyze_adjusted_improvement.py`, `analyze_stroke_trends.py`, `analyze_illinois_pacing.py`, `analyze_200_*`, `analyze_long_distance_pacing.py` |
-
-## Current data-to-result chain
-
-```text
-official normalized sources + committed scraper snapshot
-  -> frozen data/illinois_snapshot_2026_10_02_213328/dataset.sqlite3 :: times
-  -> output/illinois_snapshot_2026_10_02_213328/manifest.json
-  -> analyze_seasonal_free_back.py
-  -> seasonal_free_back/ reports, CSVs, and figures
-  -> build_research_presentation.py --seasonal
-  -> seasonal_free_back/presentation/ PDF, PowerPoint, and notes
-```
-
-[Reproduction instructions](reproduction.md) list the frozen inputs and commands.
+The primary analysis reads swimmer-level observations from the frozen Illinois
+SQLite snapshot and writes the seasonal report and tables under the local
+`output/` directory. The files in [`findings/`](../findings/README.md) are the
+reviewed copies for sharing. The [reproduction guide](reproduction.md) lists the
+inputs and flags for the empirical runs.

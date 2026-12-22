@@ -199,8 +199,8 @@ Use 400 independent exponential multiplier draws, one weight per unique swimmer 
 The frozen logical SHA-256 is verified before every run. Point estimates are independently rerun within the analysis, and historical narrow rank/log coefficients and intervals are reconstructed from source races and checked against preserved outputs. `--verify` reruns all bootstrap draws and prediction folds and compares every numeric output, leaving previous results intact. See the [reproduction guide](../docs/reproduction.md) for the verification inputs and commands.
 
 ```bash
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python analyze_seasonal_free_back.py --analysis-dir output/illinois_snapshot_2026_10_02_213328 --bootstrap 400
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python analyze_seasonal_free_back.py --analysis-dir output/illinois_snapshot_2026_10_02_213328 --bootstrap 400 --verify
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m swimresearch.analysis.analyze_seasonal_free_back --analysis-dir output/illinois_snapshot_2026_10_02_213328 --bootstrap 400
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m swimresearch.analysis.analyze_seasonal_free_back --analysis-dir output/illinois_snapshot_2026_10_02_213328 --bootstrap 400 --verify
 python -m unittest discover -s tests -p test_seasonal_free_back.py
 ```
 

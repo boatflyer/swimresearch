@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from research_storage import compact_result_views, iter_rows, replace_table
+from swimresearch.research_storage import compact_result_views, iter_rows, replace_table
 
 
 class ResearchStorageTests(unittest.TestCase):

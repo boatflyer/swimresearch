@@ -1,6 +1,6 @@
 import unittest
 import numpy as np
-from analyze_swimming_drag_work import drag_work, relative_work
+from swimresearch.analysis.analyze_swimming_drag_work import drag_work, relative_work
 
 
 class DragWorkTests(unittest.TestCase):

@@ -2,8 +2,8 @@
 import unittest
 from collections import defaultdict
 import numpy as np
-from adjust_stroke_swimmer_effects import estimate, demean
-from extend_stroke_correlations import coordinates
+from swimresearch.analysis.adjust_stroke_swimmer_effects import estimate, demean
+from swimresearch.analysis.extend_stroke_correlations import coordinates
 
 
 class SwimmerFixedEffectsTests(unittest.TestCase):

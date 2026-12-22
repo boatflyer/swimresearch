@@ -4,7 +4,7 @@ from datetime import date
 
 import numpy as np
 
-from analyze_seasonal_free_back import (SeasonData, association, fit_meet_offsets,
+from swimresearch.analysis.analyze_seasonal_free_back import (SeasonData, association, fit_meet_offsets,
                                         masks, season_year, weighted_residual)
 
 

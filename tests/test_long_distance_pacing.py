@@ -2,7 +2,7 @@
 
 import unittest
 
-from analyze_long_distance_pacing import half_ratio, validated_segments
+from swimresearch.analysis.analyze_long_distance_pacing import half_ratio, validated_segments
 
 
 class LongDistancePacingTests(unittest.TestCase):

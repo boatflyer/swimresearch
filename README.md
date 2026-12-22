@@ -6,6 +6,18 @@ The current primary study asks whether seasonal 100 freestyle predicts
 The repository contains offline analysis, presentation code, tests, and a
 synthetic demo. Empirical inputs and generated research artifacts are stored locally.
 
+## Final findings
+
+| Read | What it contains |
+| --- | --- |
+| [Seasonal study report](findings/report.md) | Full methods, results, figures, and limitations |
+| [Final slides (PDF)](findings/swimming_research.pdf) · [PowerPoint](findings/swimming_research.pptx) | The nine-slide presentation used to share the study |
+| [Aggregate tables and estimates](findings/README.md) | Matching rules, prediction accuracy, and the final correlation estimates |
+
+## Code and reproduction
+
+[Analysis code](swimresearch/analysis/) · [Presentation code](swimresearch/presentation/) · [Research guide](docs/research.md) · [Reproduction guide](docs/reproduction.md) · [Project map](docs/project-map.md)
+
 ## Run the synthetic demo
 
 From the repository root, use Python 3.11 or newer:
@@ -14,30 +26,20 @@ From the repository root, use Python 3.11 or newer:
 python3 -m venv .venv
 . .venv/bin/activate
 python examples/make_demo.py
-python analyze_ranked_strokes.py --rankings data/demo/rankings.csv --times data/demo/times.csv --output output/demo
+python -m swimresearch.analysis.analyze_ranked_strokes --rankings data/demo/rankings.csv --times data/demo/times.csv --output output/demo
 ```
 
 The demo runs offline. Its fictional inputs live in `data/demo/dataset.sqlite3`,
 which the analyzer reads through the `.csv` table names above. The report
 and analysis tables appear in `output/demo/`.
 
-## Start here
-
-| Need | Read |
-|---|---|
-| Current question, limitations, and historical studies | [Research guide](docs/research.md) |
-| Verify frozen results or rebuild the presentation | [Reproduction commands](docs/reproduction.md) |
-| Locate analyses, inputs, and outputs | [Project map](docs/project-map.md) |
-
 ## Current results
 
-The [final findings](findings/README.md) include the study report, the final
-presentation, and aggregate results.
-
 The seasonal freestyle–backstroke study includes 67,818 supporting races and
-11,839 swimmer-seasons, analyzed separately by sex and course. Ordinary valid races can occur at different
-meets in the same predefined September–August season. At least one independent
-skill indicator is required. The study uses ordinary race times.
+11,839 swimmer-seasons, analyzed separately by sex and course. Valid races can
+occur at different meets in the same predefined September–August season. The
+study uses ordinary race times and requires at least one independent skill
+indicator.
 
 Adjusted seasonal correlations are approximately .58–.61, or .45–.49 when both
 skill indicators are observed. These predictive associations are conditional

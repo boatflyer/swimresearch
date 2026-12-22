@@ -11,10 +11,10 @@ from types import SimpleNamespace
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from analyze_illinois_longitudinal import annual_bests, matched_changes
-from analyze_adjusted_improvement import adjusted_pairs, era
-from analyze_stroke_trends import affinity_pairs, percent_gain, rank_improvements, summarize_persistence
-from illinois_identity import IllinoisIdentityResolver
+from swimresearch.analysis.analyze_illinois_longitudinal import annual_bests, matched_changes
+from swimresearch.analysis.analyze_adjusted_improvement import adjusted_pairs, era
+from swimresearch.analysis.analyze_stroke_trends import affinity_pairs, percent_gain, rank_improvements, summarize_persistence
+from swimresearch.illinois_identity import IllinoisIdentityResolver
 
 
 def swimmer(registration, birthday=date(2010, 4, 3)):

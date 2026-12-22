@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from analyze_200_evenness_correlation import pooled_rank_correlation
+from swimresearch.analysis.analyze_200_evenness_correlation import pooled_rank_correlation
 
 
 def cell(base: float, increasing_unevenness: bool) -> list[dict]:

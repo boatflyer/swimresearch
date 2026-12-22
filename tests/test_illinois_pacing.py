@@ -7,7 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from analyze_illinois_pacing import (
+from swimresearch.analysis.analyze_illinois_pacing import (
     cross_meet_records, fade_points, prelim_records, unique_prelim_final_pairs,
     validated_halves,
 )

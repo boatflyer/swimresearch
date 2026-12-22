@@ -3,8 +3,8 @@ import unittest
 from datetime import date
 import numpy as np
 
-from analyze_seasonal_free_back import SeasonData, masks
-from analyze_seasonal_extensions import (
+from swimresearch.analysis.analyze_seasonal_free_back import SeasonData, masks
+from swimresearch.analysis.analyze_seasonal_extensions import (
     fit_on_cohort, run_e1_cohort_decomposition, run_e2_tetrad_analysis
 )
 

@@ -7,7 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from analyze_200_split_ratios import age_cells, cell_comparison, selected_200_races
+from swimresearch.analysis.analyze_200_split_ratios import age_cells, cell_comparison, selected_200_races
 
 
 def result(swimmer, round_name, front, back):

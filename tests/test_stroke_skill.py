@@ -3,8 +3,8 @@ import unittest
 
 import numpy as np
 
-from analyze_free_back_skill import matched_cells, measures
-from analyze_stroke_skill import PAIRS, STROKES, STRATA, combine_family, models
+from swimresearch.analysis.analyze_free_back_skill import matched_cells, measures
+from swimresearch.analysis.analyze_stroke_skill import PAIRS, STROKES, STRATA, combine_family, models
 
 
 class StrokeSkillTests(unittest.TestCase):

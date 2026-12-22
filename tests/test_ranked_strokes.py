@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import analyze_ranked_strokes as study
+import swimresearch.analysis.analyze_ranked_strokes as study
 
 
 class RankedStrokeTests(unittest.TestCase):
